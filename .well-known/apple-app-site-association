@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["9ZWWS632X4.com.riplabs.opten"],
+        "components": [
+          { "/": "/opten/plaid", "comment": "Plaid sends people back to Opten here after they sign in on their bank's own site or app" },
+          { "/": "/opten/plaid/*" }
+        ]
+      }
+    ]
+  }
+}
