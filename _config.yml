@@ -1,0 +1,4 @@
+# GitHub Pages builds this site with Jekyll, which skips dot-folders unless they're listed here.
+# .well-known holds the apple-app-site-association file that lets iPhone apps open links on this domain.
+include:
+  - .well-known
