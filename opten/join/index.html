@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Join your partner on Opten</title>
+  <style>
+    body { font-family: -apple-system, Helvetica, Arial, sans-serif; max-width: 560px; margin: 80px auto; padding: 0 16px; color: #111; background: #fff; line-height: 1.5; }
+    @media (prefers-color-scheme: dark) { body { color: #eee; background: #111; } a { color: #6ea8ff; } }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    .code { font-size: 32px; font-weight: 700; letter-spacing: 4px; margin: 16px 0; }
+  </style>
+</head>
+<body>
+  <h1>Join your partner on Opten</h1>
+  <p id="lead">Your partner invited you to share Opten, so you can see your money together.</p>
+  <p id="code" class="code" hidden></p>
+  <ol>
+    <li>Get Opten on your iPhone. While it's in testing, it comes through TestFlight: open the TestFlight invitation your partner set up for you.</li>
+    <li>Tap the invite link again. Opten opens to <strong>Join your partner</strong> with the code filled in.</li>
+    <li>Or open Opten and go to <strong>Settings</strong> &gt; <strong>Household</strong> &gt; <strong>Join your partner</strong>, and type the code<span id="code-note"> above</span>.</li>
+  </ol>
+  <p>The code works once, for 48 hours. If it has expired, ask your partner for a new one.</p>
+  <p>Questions: <a href="mailto:support@riplabsllc.com">support@riplabsllc.com</a></p>
+  <p style="color:#888;font-size:14px">RIP Labs LLC, 82 Wendell Ave., Ste 100, Pittsfield, MA 01201</p>
+  <script>
+    // Show the code from ?code= so it can be typed in by hand. Only letters and numbers are kept.
+    (function () {
+      var raw = new URLSearchParams(window.location.search).get('code') || '';
+      var code = raw.toUpperCase().replace(/[^A-Z0-9]/g, '');
+      var note = document.getElementById('code-note');
+      if (code.length !== 8) { note.textContent = ' from your partner'; return; }
+      var el = document.getElementById('code');
+      el.textContent = code.slice(0, 4) + '-' + code.slice(4);
+      el.hidden = false;
+    })();
+  </script>
+</body>
+</html>
