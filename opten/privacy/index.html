@@ -42,7 +42,7 @@
   <ul>
     <li><strong>Supabase</strong> (database, sign-in and server functions, hosted in the United States) stores everything above. Bank access tokens are kept encrypted.</li>
     <li><strong>Plaid</strong> connects your banks and sends us the account information above. Plaid handles your information under its own <a href="https://plaid.com/legal/">End User Privacy Policy</a>.</li>
-    <li><strong>Anthropic</strong> reads a statement or rate scan when Opten doesn't already have a reader for its layout. We send it the file, or its text, and it sends back the transactions or rates for you to review. Under its commercial terms Anthropic doesn't use what we send to train its models.</li>
+    <li><strong>Anthropic</strong> reads a statement or rate scan when Opten doesn't already have a reader for its layout, and only if you said yes when Opten asked (you can change it in Settings &gt; AI reading). We send it the file, or its text, and it sends back the transactions or rates for you to review. Under its commercial terms Anthropic doesn't use what we send to train its models.</li>
     <li><strong>Expo</strong> (by 650 Industries) relays push notifications to Apple's push service. A notification carries an alert's short title, such as "Japan trip is 50% funded", and never an amount.</li>
     <li><strong>Resend</strong> sends sign-in codes by email.</li>
     <li><strong>RevenueCat</strong> and <strong>Apple</strong> process and confirm subscriptions.</li>
