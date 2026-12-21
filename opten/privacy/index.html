@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opten Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, Helvetica, Arial, sans-serif; max-width: 680px; margin: 48px auto; padding: 0 16px; color: #111; background: #fff; line-height: 1.55; }
+    @media (prefers-color-scheme: dark) { body { color: #eee; background: #111; } a { color: #6ea8ff; } td, th { border-color: #333 !important; } }
+    h1 { font-size: 28px; margin-bottom: 4px; } h2 { font-size: 19px; margin-top: 32px; }
+    .muted { color: #777; font-size: 14px; }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; } td, th { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Opten, by RIP Labs LLC, a Massachusetts limited liability company. Effective December 21, 2026.</p>
+
+  <p>Opten is a budgeting app: it shows where your money goes, what it costs in hours of your work, and what else it could do. To do that it needs your financial information, so here is exactly what it keeps and why. In short: we use your information only to run Opten for you. There are no ads, no analytics or tracking tools, and we never sell your information or share it for advertising.</p>
+
+  <h2>What we collect, and why</h2>
+  <table>
+    <tr><th>Information</th><th>Where it comes from</th><th>Why</th></tr>
+    <tr><td>Your email address</td><td>You, when you sign in</td><td>To sign you in with a one-time code and to contact you about your account. We don't send marketing email.</td></tr>
+    <tr><td>Your bank, card, loan and investment accounts: institution, account names and types, the last 4 digits of account numbers, and balances</td><td>Plaid, when you connect a bank</td><td>To show your accounts, net worth, goals and debt plan.</td></tr>
+    <tr><td>Transactions: date, amount, merchant name, category and whether they're pending</td><td>Plaid, and statements you add</td><td>To show your spending, budgets, recurring charges and double charges, and hours of work.</td></tr>
+    <tr><td>Card and loan details: interest rates, minimum payments, due dates, credit limits and promotional rates</td><td>Plaid, statements and screenshots you scan, or you</td><td>For the debt plan and promotion payoff reminders.</td></tr>
+    <tr><td>Statement PDFs, screenshots and photos you choose to add</td><td>You</td><td>To read their transactions, balances or rates. The file is deleted once it's read; only what you confirm is kept, with a fingerprint of the file so the same statement isn't added twice.</td></tr>
+    <tr><td>What you enter: pay and hours, goals, budgets, categories and rules, notes, accounts and transactions you add by hand, debts, homes (the state, the first three digits of the ZIP code and any value you type), college goals, and money check-up answers (such as an employer match, and your birth year if you give it)</td><td>You</td><td>For the features they belong to.</td></tr>
+    <tr><td>Your household: your partner's account, the name each of you shows the other, and what each of you shares</td><td>You and your partner</td><td>To show your money together (see below).</td></tr>
+    <tr><td>Your phone's time zone and push notification token</td><td>The app</td><td>To send alerts, and to hold them overnight (9 PM to 8 AM).</td></tr>
+    <tr><td>An anonymous purchase ID and your subscription status</td><td>Apple and RevenueCat, when you start a trial or subscribe</td><td>To unlock Opten. Apple handles payment; we never see your card or Apple ID.</td></tr>
+    <tr><td>Counts of what you've used, such as statements read with AI and banks connected</td><td>Our servers</td><td>To keep within limits and costs. These are counts, not a record of what you looked at.</td></tr>
+    <tr><td>Your IP address</td><td>Our hosting provider, with each request</td><td>Standard server logs, kept for a short time, to run and secure the service.</td></tr>
+  </table>
+  <p>Opten never sees or stores your bank username or password: you sign in to your bank through Plaid. Opten only reads your accounts; it can't move money. App lock's setting stays on your phone. We don't collect your contacts, location, photos you don't pick, browsing history or any advertising identifier.</p>
+
+  <h2>Your partner</h2>
+  <p>If you invite a partner, or join theirs, the two of you form a household. Your partner sees each of your accounts at the level you choose: everything, the balance only, or nothing. Shared goals, budgets, categories, rules and the debt plan are the household's, and alerts about shared goals go to both of you. Either of you can leave at any time without the other's approval, and access to each other's information ends right away. Each of you keeps the accounts you connected, and a copy of the household's plans as of that day. Only invite someone you trust; household members must be 18 or older.</p>
+
+  <h2>Services that handle this information for us</h2>
+  <ul>
+    <li><strong>Supabase</strong> (database, sign-in and server functions, hosted in the United States) stores everything above. Bank access tokens are kept encrypted.</li>
+    <li><strong>Plaid</strong> connects your banks and sends us the account information above. Plaid handles your information under its own <a href="https://plaid.com/legal/">End User Privacy Policy</a>.</li>
+    <li><strong>Anthropic</strong> reads a statement or rate scan when Opten doesn't already have a reader for its layout. We send it the file, or its text, and it sends back the transactions or rates for you to review. Under its commercial terms Anthropic doesn't use what we send to train its models.</li>
+    <li><strong>Expo</strong> (by 650 Industries) relays push notifications to Apple's push service. A notification carries an alert's short title, such as "Japan trip is 50% funded", and never an amount.</li>
+    <li><strong>Resend</strong> sends sign-in codes by email.</li>
+    <li><strong>RevenueCat</strong> and <strong>Apple</strong> process and confirm subscriptions.</li>
+    <li><strong>GitHub</strong> runs scheduled jobs, such as loading market prices and catching up bank syncs.</li>
+  </ul>
+  <p>Each uses the information only to provide its service to us. Market prices, Treasury rates, home price indexes and the figures used for comparisons by age come from public or licensed sources; we send those sources nothing about you.</p>
+  <p>When Opten reads a statement in a new layout, it may save a template of that layout's fixed headings and labels so the next statement like it can be read without AI. Templates are checked so they hold no names, numbers or transactions, and after we review one it may be used to read other people's statements in the same layout.</p>
+
+  <h2>How long we keep it</h2>
+  <p>We keep your information while you have an Opten account. You can disconnect a bank and choose whether its history stays or goes, delete a statement and what it added, or delete everything: <strong>Settings &gt; Your data &gt; Delete my account</strong> leaves your household, disconnects your banks at Plaid and deletes your information from our servers. Deleting your account doesn't cancel an App Store subscription; manage that in your Apple account. Copies in our database provider's routine backups are replaced on their normal schedule.</p>
+
+  <h2>Your choices and rights</h2>
+  <ul>
+    <li>Download a copy of your information in the app (<strong>Settings &gt; Your data</strong>), or delete your account there.</li>
+    <li>Choose what your partner sees for each account, and leave a household at any time.</li>
+    <li>Turn notifications off in <strong>Settings &gt; Notifications</strong> or in iPhone Settings.</li>
+    <li>Ask us what we hold about you, or to correct or delete it, at <a href="mailto:support@riplabsllc.com">support@riplabsllc.com</a> from the email you sign in with.</li>
+    <li>Residents of California and other US states with privacy laws have these same rights. We don't sell or "share" personal information as those laws define it, and we won't treat you differently for using your rights.</li>
+  </ul>
+
+  <h2>Age</h2>
+  <p>Opten is for adults 18 and older. We don't knowingly collect information from anyone younger. If you believe someone under 18 has an account, contact us and we'll delete it.</p>
+
+  <h2>Security</h2>
+  <p>Information is sent over encrypted connections. Bank access tokens are encrypted where they're stored, and the database lets each person reach only their own information and what their partner shares with them. App lock can require Face ID or your passcode to open Opten. No system is perfectly secure; if a breach affects your information, we'll tell you as the law requires.</p>
+
+  <h2>Where it's available</h2>
+  <p>Opten is offered in the United States, and your information is stored and processed in the United States.</p>
+
+  <h2>Changes</h2>
+  <p>If we change this policy we'll update the date above, and for significant changes we'll tell you in the app.</p>
+
+  <h2>Contact</h2>
+  <p>RIP Labs LLC, 82 Wendell Ave., Ste 100, Pittsfield, MA 01201<br><a href="mailto:support@riplabsllc.com">support@riplabsllc.com</a></p>
+  <p class="muted"><a href="/opten/terms/">Terms of Use</a> · <a href="/opten/support/">Help and support</a></p>
+</body>
+</html>
